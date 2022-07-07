@@ -4,5 +4,7 @@
 (из самого верхнего уровня)
 
 Внешний вид приложения
-![](https://user-images.githubusercontent.com/71733602/177019678-97fbb168-a6e2-4b90-aa7c-a022281f6443.png)
+
+![Screenshot from 2022-07-06 06-49-45](https://user-images.githubusercontent.com/71733602/177778687-18399f2e-cad8-4eb7-b9dc-858bf3ea817d.png)
+
 
